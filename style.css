@@ -1,0 +1,136 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+.navbar{
+    display: flex;
+    gap: 50px;
+    background-color: rgb(15, 24, 39);
+    margin-top: 0px;
+}
+h3{
+    margin-left: 30px;
+    margin-right: 330px;
+    color: white;
+    font-weight: 400;
+    display: block;
+    font-size: larger;
+
+}
+body{
+    margin: 0px;
+    background-color: rgba(6, 13, 27);
+}
+button{
+   width: auto;
+    height: 59px;
+    background-color:rgb(15, 24, 39) ;
+    border: none;
+    color: white;
+    transition: all 0.25s ease-in;
+}
+
+.search{
+    margin-top: 15px;
+    border-radius: 12px;
+    height: 30px;
+    width: 185px;
+    opacity: 0.6;
+    border: none;
+    margin-left: 20px;
+    color: rgba(0, 0, 0, 0.626);
+    text-align: justify;
+    font-size: small;
+    padding-left: 10px;
+}
+.search::placeholder{
+    font-size: 10px;
+    text-align: left;
+}
+.search:hover{
+    cursor: pointer;
+}
+button:hover{
+    cursor: pointer;
+   background-color: rgb(25, 40, 65);
+}
+h2{
+    text-align: center;
+    color: white;
+    font-weight: 700;
+    font-size: larger;
+    font-size: x-large;
+}
+#newline{
+     text-align: center;
+    color: white;
+    font-weight: 700;
+    font-size: larger;
+    font-size: large;
+    text-align: center;
+    position: relative;
+    left: 150px;
+    top: -5px;
+    font-weight: 50;
+    margin-bottom: 30px;
+
+}
+.grid1d{
+    display:inline-flex;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    flex-direction: row;
+    height:300px;
+    gap: 120px;
+    margin-left: 160px;
+    align-items: center;
+    justify-content: center;
+}
+img{
+    display: block;
+    height: 220px;
+    width: 150px;
+    border-radius: 10px;
+    margin-bottom: 35px;
+    position: relative;
+    top: 25px;
+    left: 20px;
+    alt:"image";
+}
+.card1{
+    display: inline-block;
+    margin-left: 30px;
+    height: 320px;
+    width: 190px;
+    border-radius: 20px;
+    background-color: rgba(25, 40, 65,0.75); 
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    transition: all ease-in 0.35s;
+    margin-top: 10px;
+}
+span{
+    font-weight: 500;
+}
+.card1:hover{
+    transform: scale(1.10);
+    cursor: pointer;
+}
+a{
+    text-decoration: none;
+}
+.profile{
+    margin: 0px 0px 0px;
+    display: block;
+    height: 50px;
+    width: 50px;
+    border-radius: 25px;
+    position: relative;
+    top: 4.9px;
+    left: 330px;
+}
+.profile:hover{
+    cursor: pointer;
+    opacity: 0.85;
+}
